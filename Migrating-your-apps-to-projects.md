@@ -3,7 +3,7 @@ If you are using [Crowdcrafting](http://crowdcrafting.org/), you may have not no
 
 This change affects not only PyBosssa itself, but all the PyBossa ecosystem, including [pybossa.js](https://github.com/PyBossa/pybossa.js), [pybossa-client](https://github.com/PyBossa/pybossa-client), [enki](https://github.com/PyBossa/enki) and [pbs](https://github.com/PyBossa/pbs).
 
-**This changes will take effect from DATE.**
+**This changes will take effect from 6th April 2015..**
 
 ### How does this affect you, as the owner of a project on Crowdcrafting?
 
