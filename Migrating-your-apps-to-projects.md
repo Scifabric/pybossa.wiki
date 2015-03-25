@@ -25,6 +25,6 @@ This change affects not only PyBosssa itself, but all the PyBossa ecosystem, inc
 
   These changes are from pybossa-client v1.0.0 on You should update your calls to that functions in your scripts if you are updating to v1.0.0 or, if you prefer, you can stick to the previous version 0.4.1, which keeps the old API.
 
-3. If you are using the PyBossa REST API at Crowdcrafting, please note that from now on the endpoint /api/app/ will be changed to /api/project/. However, we will keep the old one redirecting to the new one for backwards compatibility (for XXX time or forever?).
+3. If you are using the PyBossa REST API at Crowdcrafting, please note that from now on the endpoint /api/app/ will be changed to /api/project/. However, we will keep the old one redirecting to the new one for backwards compatibility until **1st May 2015**.
 
 4. If you are using any other libraries like pbs, enki or pybossa.js you don’t have to do anything at all, as they all keep the same API as always.
