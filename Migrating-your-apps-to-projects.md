@@ -33,7 +33,6 @@ This change affects not only PyBosssa itself, but all the PyBossa ecosystem, inc
 You will need as usual to run the alembic upgrade head command to migrate the DB to the latest changes. Then be sure your server theme has been upgraded to the latest version of PyBossa as lots of URLs will be broken (pybossa-default-theme is already migrated). Then, you can include in your Nginx server the following set of rules:
 
 ```
-location ~ /api/app {¬                                                                                                            
-rewrite ^/api/app http://$server_name/api/project$1 permanent;¬                                                                                                                                                     }¬                                                                                                            location ~ /app {
-rewrite ^/app(.*) http://$server_name/project$1 permanent;¬                                                                                                 }¬    
+location ~ /api/app {rewrite ^/api/app http://$server_name/api/project$1 permanent;}
+location ~ /app {rewrite ^/app(.*) http://$server_name/project$1 permanent;}
 ```
