@@ -1,1 +1,1 @@
-See http://pybossa.readthedocs.org/
+See http://docs.pybossa.com/
